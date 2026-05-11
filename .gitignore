@@ -1,0 +1,4 @@
+node_modules/
+dist/
+backend/digilung.db
+backend/server_test.log
